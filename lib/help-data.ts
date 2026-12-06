@@ -17,7 +17,7 @@ import {
   Users,
   Code2,
   Truck,
-  User,
+  Mağaza,
   type LucideIcon,
 } from "lucide-react"
 
@@ -893,7 +893,7 @@ export const categories: Category[] = [
     name: "Store Go",
     shortName: "Mağaza",
     description: "Mağaza işlemleri",
-    icon: User,
+    icon: Mağaza,
     color: "primary",
     group: "main",
     articles: [
