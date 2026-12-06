@@ -176,14 +176,15 @@ export const categories: Category[] = [
           {
             body:
               "BANPAN Hesabınızı kapatmak için toplu veritabanı veya auth.banpansoftware.com adresine girin yeni hesap oluşturun ve oluşturduğunuz hesabın içinde aşağı kaydırın. ",
-              "1 - Hesap merkezini bulun. Sonuç: Merkezi bulmak",
-              "2 - Hizmetler kısmına gelin Sonuç: Hizmetleri bulmak",
-              "İstediğiniz hizmetin yapısını kesin ve hesabı kapatın. Sonuç: Hizmetleri keser ve hesabı kapatır."  
+              
           },
           {
             heading: "Dikkat edilmesi gerekenler",
             body:
               "Aktif aboneliklerinizi önce iptal edin. Kapatma talebinden sonra hesabınız 30 gün içinde kalıcı olarak silinir; bu süre içinde giriş yaparak işlemi iptal edebilirsiniz.",
+              "1 - Hesap merkezini bulun. Sonuç: Merkezi bulmak",
+              "2 - Hizmetler kısmına gelin Sonuç: Hizmetleri bulmak",
+              "İstediğiniz hizmetin yapısını kesin ve hesabı kapatın. Sonuç: Hizmetleri keser ve hesabı kapatır."  
           },
         ],
       },
