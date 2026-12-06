@@ -27,6 +27,9 @@ export function SiteHeader() {
           <Link href="/#iletisim" className="transition-colors hover:text-primary-foreground">
             Bize Ulaşın
           </Link>
+          <Link href="/#kategoriler" className="transition-colors hover:text-primary-foreground">
+            Sık bakılan Konular 
+          </Link>
         </nav>
 
         <Link
