@@ -638,7 +638,7 @@ export const categories: Category[] = [
     name: "Store Go",
     shortName: "Mağaza",
     description: "Mağaza işlemleri",
-    icon: UserCircle,
+    icon: User,
     color: "primary",
     group: "main",
     articles: [
