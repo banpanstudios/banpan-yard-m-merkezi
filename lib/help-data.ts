@@ -175,7 +175,10 @@ export const categories: Category[] = [
         content: [
           {
             body:
-              "Hesabınızı kapatmadan önce verilerinizi indirmenizi öneririz. Hesap kapatma işlemi geri alınamaz ve tüm BANPAN hizmetlerine erişiminizi sonlandırır.",
+              "BANPAN Hesabınızı kapatmak için toplu veritabanı veya auth.banpansoftware.com adresine girin yeni hesap oluşturun ve oluşturduğunuz hesabın içinde aşağı kaydırın. ",
+              "1 - Hesap merkezini bulun. Sonuç: Merkezi bulmak",
+              "2 - Hizmetler kısmına gelin Sonuç: Hizmetleri bulmak",
+              "İstediğiniz hizmetin yapısını kesin ve hesabı kapatın. Sonuç: Hizmetleri keser ve hesabı kapatır.",  
           },
           {
             heading: "Dikkat edilmesi gerekenler",
