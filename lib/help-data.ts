@@ -633,39 +633,7 @@ export const categories: Category[] = [
       },
     ],
   },
-   {
-    slug: "store_go",
-    name: "Store Go",
-    shortName: "Mağaza",
-    description: "Mağaza işlemleri",
-    icon: User,
-    color: "primary",
-    group: "main",
-    articles: [
-      {
-        slug: "mağaza_işlemleri",
-        title: "Mağaza yardımları",
-        summary: "BANPAN Store Go Genel yardım mı",
-        readTime: "3 dk",
-        updated: "2 Ağustos 2026",
-        content: [
-          {
-            body:
-              "BANPAN Store Go BANPAN Corportion tarafınca geliştirilen bir uygulama mağazasıdır.",
-          },
-          {
-            heading: "Hesap oluşturma adımları",
-            body: "Aşağıdaki adımları takip ederek yeni bir hesap açabilirsiniz:",
-            steps: [
-              "Yardım için Lisa Aı basın",
-              "2 Adımlı doğrulama mağaza için zorunludur kapatılamaz",
-              "Geçerli bir e-posta adresi veya telefon numarası girin",
-              "Güçlü bir şifre belirleyin (en az 10 karakter, büyük/küçük harf ve rakam içermeli)",
-              "Geliştirici olmak için geliştirici yardımına bakın",
-            ],
-          },
-        ],
-      },
+   
   {
     slug: "gizlilik-politikasi",
     name: "Gizlilik ve Veri Politikaları",
