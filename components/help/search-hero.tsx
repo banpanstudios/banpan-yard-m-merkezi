@@ -33,6 +33,7 @@ export function SearchHero() {
         BANPAN Corporation (İnc) YARDIM MERKEZİ
         </h1>
         <h2>Makaleler arası arama yapın.</h2>
+        <p1>BANPAN Türkiye Desteğini kullanıyorsunuz.</p>
         <p className="mt-4 text-base text-primary-foreground/75 text-pretty sm:text-lg">
           DeepMeed, hesap merkezi, BANPAN Pay, mağaza ve birçok konuda yardım alın.
         </p>
