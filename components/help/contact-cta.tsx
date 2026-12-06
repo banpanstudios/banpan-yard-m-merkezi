@@ -23,7 +23,7 @@ const channels = [
   {
     icon: Mail,
     title: "E-posta",
-    description: "support@banpansoftware.com veya support-ban-pan-lap-seki@banpansoftware.com ulaşın.",
+    description: "info@banpansoftware.com veya support-ban-pan-lap-seki@banpansoftware.com ulaşın.",
     action: "E-posta gönder",
   },
   
