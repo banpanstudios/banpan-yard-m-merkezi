@@ -66,37 +66,7 @@ export const categories: Category[] = [
             body:
               "BANPAN Hesabı; BANPAN Cloud, BANPAN Pay, BANPAN Mail ve diğer tüm BANPAN hizmetlerine tek bir kimlikle erişmenizi sağlar. Hesabınızı web üzerinden veya mobil uygulama üzerinden birkaç dakika içinde oluşturabilirsiniz.",
           },
-          {
-    slug: "store_go",
-    name: "Store Go",
-    shortName: "Mağaza",
-    description: "Mağaza işlemleri",
-    icon: UserCircle,
-    color: "primary",
-    group: "main",
-    articles: [
-      {
-        slug: "mağaza_işlemleri",
-        title: "Mağaza yardımları",
-        summary: "BANPAN Store Go Genel yardım mı",
-        readTime: "3 dk",
-        updated: "2 Ağustos 2026",
-        content: [
-          {
-            body:
-              "BANPAN Store Go BANPAN Corportion tarafınca geliştirilen bir uygulama mağazasıdır.",
-          },
-          {
-            heading: "Hesap oluşturma adımları",
-            body: "Aşağıdaki adımları takip ederek yeni bir hesap açabilirsiniz:",
-            steps: [
-              "Yardım için Lisa Aı basın",
-              "2 Adımlı doğrulama mağaza için zorunludur kapatılamaz",
-              "Geçerli bir e-posta adresi veya telefon numarası girin",
-              "Güçlü bir şifre belirleyin (en az 10 karakter, büyük/küçük harf ve rakam içermeli)",
-              "Geliştirici olmak için geliştirici yardımına bakın",
-            ],
-          },
+        
           {
             heading: "Kurumsal hesaplar",
             body:
@@ -914,6 +884,37 @@ export const categories: Category[] = [
           { body: "Standart teslimat 2-4 iş günü, hızlı teslimat seçeneği ise 1 iş günü içinde tamamlanır. Teslimat süreleri bölgeye göre değişebilir." },
         ],
       },
+        {
+    slug: "store_go",
+    name: "Store Go",
+    shortName: "Mağaza",
+    description: "Mağaza işlemleri",
+    icon: UserCircle,
+    color: "primary",
+    group: "main",
+    articles: [
+      {
+        slug: "mağaza_işlemleri",
+        title: "Mağaza yardımları",
+        summary: "BANPAN Store Go Genel yardım mı",
+        readTime: "3 dk",
+        updated: "2 Ağustos 2026",
+        content: [
+          {
+            body:
+              "BANPAN Store Go BANPAN Corportion tarafınca geliştirilen bir uygulama mağazasıdır.",
+          },
+          {
+            heading: "Hesap oluşturma adımları",
+            body: "Aşağıdaki adımları takip ederek yeni bir hesap açabilirsiniz:",
+            steps: [
+              "Yardım için Lisa Aı basın",
+              "2 Adımlı doğrulama mağaza için zorunludur kapatılamaz",
+              "Geçerli bir e-posta adresi veya telefon numarası girin",
+              "Güçlü bir şifre belirleyin (en az 10 karakter, büyük/küçük harf ve rakam içermeli)",
+              "Geliştirici olmak için geliştirici yardımına bakın",
+            ],
+          },
     ],
   },
 ]
