@@ -30,8 +30,9 @@ export function SearchHero() {
       />
       <div className="relative mx-auto max-w-3xl px-4 text-center sm:px-6">
         <h1 className="font-heading text-3xl font-bold tracking-tight text-primary-foreground text-balance sm:text-5xl">
-        BANPAN Corporation (İnc) YARDIM MERKEZİ
+        BANPAN YARDIM MERKEZİ
         </h1>
+        <h1>Sizlere nasıl yardımcı olabiliriz?</h>
         <h2>Türkiye Desteğini kullanıyorsunuz.</h2>
         <p className="mt-4 text-base text-primary-foreground/75 text-pretty sm:text-lg">
           DeepMeed, hesap merkezi, BANPAN Pay, mağaza ve birçok konuda yardım alın.
