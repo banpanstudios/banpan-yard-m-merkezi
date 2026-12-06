@@ -848,7 +848,7 @@ export const categories: Category[] = [
         readTime: "3 dk",
         updated: "22 Mayıs 2026",
         content: [
-          { body: "API anahtarlarınızı ücretli oluşturmak için apı.banpansoftware.com'a gidin eğer ücretsiz (test veya demo) anahtar alacaksanız deepmeed.banpansoftware.com'a gidin." },
+          { body: "API anahtarların��zı ücretli oluşturmak için apı.banpansoftware.com'a gidin eğer ücretsiz (test veya demo) anahtar alacaksanız deepmeed.banpansoftware.com'a gidin." },
           { body:" 1 - Hesap oluşturun ve hesabınıza API desteğini kurun, kurmak için store.banpansoftware.com'a gidin hesabınızla giriş yapın ve sayfayı yenileyin. Geliştirici olacaksanız demo model tercih edin."},
         ],
       },
@@ -887,6 +887,39 @@ export const categories: Category[] = [
       },
     ],
   },
+  {
+    slug: "store_go",
+    name: "Store Go",
+    shortName: "Mağaza",
+    description: "Mağaza işlemleri",
+    icon: User,
+    color: "primary",
+    group: "main",
+    articles: [
+      {
+        slug: "mağaza_işlemleri",
+        title: "Mağaza yardımları",
+        summary: "BANPAN Store Go Genel yardım mı",
+        readTime: "3 dk",
+        updated: "2 Ağustos 2026",
+        content: [
+          {
+            body:
+              "BANPAN Store Go BANPAN Corportion tarafınca geliştirilen bir uygulama mağazasıdır.",
+          },
+          {
+            heading: "Hesap oluşturma adımları",
+            body: "Aşağıdaki adımları takip ederek yeni bir hesap açabilirsiniz:",
+            steps: [
+              "Yardım için Lisa Aı basın",
+              "2 Adımlı doğrulama mağaza için zorunludur kapatılamaz",
+              "Geçerli bir e-posta adresi veya telefon numarası girin",
+              "Güçlü bir şifre belirleyin (en az 10 karakter, büyük/küçük harf ve rakam içermeli)",
+              "Geliştirici olmak için geliştirici yardımına bakın",
+            ],
+          },
+        ],
+      },
 ]
 
 
