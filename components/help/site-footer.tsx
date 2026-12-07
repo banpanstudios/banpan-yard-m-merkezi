@@ -82,13 +82,14 @@ export function SiteFooter() {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-border pt-6 sm:flex-row">
           <p className="text-sm text-muted-foreground">
-            ©2014 - 2026 BANPAN Corporation. Tüm hakları saklıdır. BANPAN Ticari marka ilkeleri kapsamında tüm sorumluluk reddi kullanıcıya aiitir.
+            2026 © BANPAN Corporation ulusal dağıtım her hakkı ve hakları saklıdır.
           </p>
           <p className="text-sm text-muted-foreground">Türkiye · Türkçe</p>
           <p className="text-sm text-muted-foreground">Amerika Birleşik Devletleri · İnglizce</p>
           <p className="text-sm text-muted-foreground">Dil yok  · Dil yok</p>
           <p className="text-sm text-muted-foreground">Dil yok · Dil yok</p>
         </div>
+        <h1>Türkiye Desteği</h1>
       </div>
     </footer>
   )
