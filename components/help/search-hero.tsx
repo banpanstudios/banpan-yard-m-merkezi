@@ -33,9 +33,9 @@ export function SearchHero() {
         BANPAN YARDIM MERKEZİ
         </h1>
         <h2>Sizlere nasıl yardımcı olabiliriz?</h2>
-        <h2>Türkiye Desteğini kullanıyorsunuz.</h2>
+        <h1>Türkiye Desteğini kullanıyorsunuz.</h1>
         <p className="mt-4 text-base text-primary-foreground/75 text-pretty sm:text-lg">
-          DeepMeed, hesap merkezi, BANPAN Pay, mağaza ve birçok konuda yardım alın.
+         BANPAN Hizmetleri, Hesap merkezi, BANPAN Pay, BANPAN Store Go, BANPAN Apple Desteği ve fazlasına buradan erişin.
         </p>
 
         <form onSubmit={handleSubmit} className="mx-auto mt-8 max-w-xl">
@@ -52,7 +52,7 @@ export function SearchHero() {
             />
             <InputGroupAddon align="inline-end">
               <InputGroupButton type="submit" size="sm" className="rounded-full bg-accent px-4 text-accent-foreground hover:bg-accent/90">
-                Ara
+                Arama Yapın
               </InputGroupButton>
             </InputGroupAddon>
           </InputGroup>
