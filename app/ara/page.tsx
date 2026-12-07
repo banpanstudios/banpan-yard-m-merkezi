@@ -35,7 +35,7 @@ export default async function SearchPage({
         <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
           {query && (
             <p className="mb-6 text-sm text-muted-foreground">
-              “{q}” için <strong className="text-foreground">{results.length}</strong> Arama için sonuç bulunamamıştır.
+              “{q}” Aramanız için <strong className="text-foreground">{results.length}</strong> Sonuçlarımız bunlar!
             </p>
           )}
 
