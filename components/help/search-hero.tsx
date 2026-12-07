@@ -52,7 +52,7 @@ export function SearchHero() {
             />
             <InputGroupAddon align="inline-end">
               <InputGroupButton type="submit" size="sm" className="rounded-full bg-accent px-4 text-accent-foreground hover:bg-accent/90">
-                Ara
+                Arama Yapın
               </InputGroupButton>
             </InputGroupAddon>
           </InputGroup>
