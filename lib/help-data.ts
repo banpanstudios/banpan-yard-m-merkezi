@@ -232,7 +232,7 @@ export const categories: Category[] = [
             steps: [
               "Web sitesinde sağ alttaki sohbet simgesine tıklayın",
               "Mobil uygulamada Destek > Canlı Sohbet bölümünü açın",
-              "444 0 BAN (444 0 226) numaralı hattı arayın",
+              "+90 542 831 04 69 numaralı hattı arayın (Bu arama ücretsizdir.)",
             ],
           },
         ],
