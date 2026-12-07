@@ -39,6 +39,7 @@ export function SiteHeader() {
          Canlı destek merkezine bağlanın
         </Link>
       </div>
+      <h1>Destek Topluluğu Desteklenir</h1>
     </header>
   )
 }
