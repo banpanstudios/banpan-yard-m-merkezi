@@ -32,6 +32,7 @@ export function SearchHero() {
         <h1 className="font-heading text-3xl font-bold tracking-tight text-primary-foreground text-balance sm:text-5xl">
         BANPAN YARDIM MERKEZİ
         </h1>
+        <p1>BANPAN™ Gaming</p1>
         <h2>Sizlere nasıl yardımcı olabiliriz?</h2>
         <h1>Türkiye Desteğini kullanıyorsunuz.</h1>
         <p className="mt-4 text-base text-primary-foreground/75 text-pretty sm:text-lg">
